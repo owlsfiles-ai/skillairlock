@@ -1,5 +1,15 @@
 # skillairlock — بوابة تفعيل المهارات
 
+<!-- downloads:start -->
+## ⬇️ التحميل | Download
+
+- [skillairlock-0.3.0a1-py3-none-any.whl](https://github.com/owlsfiles-ai/skillairlock/releases/download/v0.3.0a1/skillairlock-0.3.0a1-py3-none-any.whl)
+- [skillairlock-0.3.0a1.pyz](https://github.com/owlsfiles-ai/skillairlock/releases/download/v0.3.0a1/skillairlock-0.3.0a1.pyz)
+- [skillairlock-0.3.0a1.tar.gz](https://github.com/owlsfiles-ai/skillairlock/releases/download/v0.3.0a1/skillairlock-0.3.0a1.tar.gz)
+- [صفحة الإصدارات | All releases](https://github.com/owlsfiles-ai/skillairlock/releases)
+<!-- downloads:end -->
+
+
 **Alpha 0.3.0a1** · GPL-3.0-or-later · Python ≥3.10 · standard library only
 
 **No skill becomes active on import.** skillairlock is a narrow
